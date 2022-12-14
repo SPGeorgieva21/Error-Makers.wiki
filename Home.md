@@ -1,6 +1,6 @@
 <p align="center">
   <a href=" rel="noopener">
-  <img src="Images/Logo.png" alt="Logo" width=25% height=25%>
+  <img src="https://github.com/SPGeorgieva21/Error-Makers/blob/main/Images/Logo.png" alt="Logo" width=25% height=25%>
   </a>
 </p>
 
