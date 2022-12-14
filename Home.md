@@ -8,7 +8,6 @@
    <img src = "https://img.shields.io/github/languages/count/SPGeorgieva21/Error-Makers?style=flat">
    <img src = "https://img.shields.io/github/repo-size/SPGeorgieva21/Error-Makers?style=flat">
    <img src = "https://img.shields.io/github/stars/SPGeorgieva21/Error-Makers?style=social">
-   <img src = "https://img.shields.io/github/contributors/SPGeorgieva21/Error-Makers?style=flat">
 </p>
 	
 ## :pencil: Table of Contents
